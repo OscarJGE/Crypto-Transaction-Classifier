@@ -1,0 +1,18 @@
+# Dependencias - ProyectoFinal (Detección de lavado Bitcoin)
+
+# Instrucciones de instalación en un entorno virtual (venv):
+#   python3 -m venv venv
+
+
+#   Windows:   venv\Scripts\activate
+#   Mac/Linux: source venv/bin/activate
+
+
+#   pip install -r requirements.txt
+
+kagglehub==0.3.4        # Descarga de datasets desde Kaggle (Download_dataset.py)
+pandas==3.0.3           # Manipulación y análisis de datos
+numpy==2.4.6            # Operaciones numéricas y manejo de arrays
+scikit-learn==1.8.0     # Modelos ML: KNN, DecisionTree, StandardScaler, métricas
+matplotlib==3.10.9      # Visualización de importancia de características (TREE.py)
+joblib==1.5.3           # Serialización y carga del modelo entrenado (save_model.py)
