@@ -1,11 +1,11 @@
-# 🔍 Detección de Lavado de Dinero en Bitcoin
+#  Detección de Lavado de Dinero en Bitcoin
 ### Clasificación de transacciones ilícitas con Machine Learning
 
 Este proyecto aplica modelos de Machine Learning sobre el dataset **Elliptic** para identificar transacciones de Bitcoin potencialmente relacionadas con lavado de dinero. Se comparan dos algoritmos (KNN y Árbol de Decisión) con diferentes conjuntos de características (10 y 15 variables) para encontrar el modelo más eficiente.
 
 ---
 
-## 📁 Estructura del proyecto
+##  Estructura del proyecto
 
 ```
 ProyectoFinal/
@@ -43,7 +43,7 @@ ProyectoFinal/
 
 ---
 
-## ⚙️ Instalación
+##  Instalación
 
 ### 1. Clonar el repositorio
 ```bash
@@ -85,7 +85,7 @@ chmod 600 ~/.config/kaggle/kaggle.json
 
 ---
 
-## 🚀 Uso
+##  Uso
 
 ### Paso 1 — Descargar el dataset
 ```bash
@@ -108,7 +108,7 @@ Clasifica todas las transacciones `unknown` del dataset con cada modelo y guarda
 
 ---
 
-## 📊 Dataset
+##  Dataset
 
 El dataset **Elliptic** contiene transacciones reales de Bitcoin anonimizadas, etiquetadas como:
 
@@ -124,7 +124,7 @@ Cada transacción tiene **165 características** que describen propiedades de la
 
 ---
 
-## 🤖 Modelos
+##  Modelos
 
 | Modelo | Features | Precisión | Recall (ilícito) |
 |--------|----------|-----------|-----------------|
@@ -137,7 +137,7 @@ Las 10 variables más importantes fueron identificadas mediante el análisis de 
 
 ---
 
-## 🛠️ Tecnologías
+##  Tecnologías
 
 - Python 3.12
 - pandas, numpy
